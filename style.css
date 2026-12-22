@@ -1,0 +1,4 @@
+body { font-family: sans-serif; max-width: 500px; margin: 20px auto; padding: 0 12px; }
+p { padding: 10px 14px; border-radius: 12px; background: #eee; }
+p.me { background: #d2f84a; text-align: right; }
+button { margin: 4px; padding: 8px 14px; border-radius: 20px; }
